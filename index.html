@@ -6,19 +6,51 @@
   <title>Kavi | Profile</title>
 </head>
 <body>
-  <h1>Kavi</h1>
-  <img src="photo.jpg" alt="Photo of Kavi" width="200">
+  <header>
+    <h1>Kavi</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-  <h2>About</h2>
-  <p>I'm a Computer Science student at NSBM Green University.</p>
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <img src="photo.jpg" alt="Photo of Kavi" width="200">
+      <p>I'm a Computer Science student at NSBM Green University.</p>
+      <a href="https://github.com/kavi-commits">My GitHub</a>
+    </section>
 
-  <h2>Skills I'm learning</h2>
-  <ul>
-    <li>Git and GitHub</li>
-    <li>HTML</li>
-  </ul>
+    <section id="skills">
+      <h2>Skills I'm learning</h2>
+      <table border="1">
+        <tr><th>Skill</th><th>Status</th></tr>
+        <tr><td>Git and GitHub</td><td>Practising</td></tr>
+        <tr><td>HTML</td><td>Learning</td></tr>
+      </table>
+    </section>
 
-  <h2>Links</h2>
-  <a href="https://github.com/kavi-commits">My GitHub</a>
+    <section id="contact">
+      <h2>Contact</h2>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required><br>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea><br>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Kavi</p>
+  </footer>
 </body>
 </html>
